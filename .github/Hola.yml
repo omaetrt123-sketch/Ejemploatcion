@@ -1,0 +1,9 @@
+name: hola a todos desde el grupo primero 1 
+on: [push] 
+jobs:
+ saludar: 
+ runs -on: ubuntu-latst
+ steps:
+ -name: muestra el mensaje de saludar a todos los del grupo
+ run: echo "hola a todos los almunos"
+ 
